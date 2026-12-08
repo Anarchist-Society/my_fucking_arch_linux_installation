@@ -535,7 +535,7 @@ sudo pacman --sync mpv
 
 ### yt-dlp
 
-[yt-dlp](https://github.com/yt-dlp/yt-dlp) es una herramienta de línea de comandos para descargar vídeos de YouTube y otros sitios. Soporta alta calidad, playlists, subtítulos y más.
+[yt-dlp](https://wiki.archlinux.org/title/Yt-dlp) es una herramienta de línea de comandos para descargar vídeos de YouTube y otros sitios. Soporta alta calidad, playlists, subtítulos y más.
 
 ```bash
 # Instalar yt-dlp, ffmpeg y python-curl_cffi
@@ -550,7 +550,7 @@ sudo pacman --sync yt-dlp ffmpeg python-curl_cffi
 
 ### exiftool
 
-[ExifTool](https://exiftool.org/) es una herramienta de línea de comandos para leer, escribir y borrar metadatos (EXIF, GPS, IPTC, XMP...) de imágenes, vídeos y otros formatos. Es útil, por ejemplo, para quitar la ubicación de una foto antes de compartirla.
+[ExifTool](https://exiftool.org/) es una herramienta de línea de comandos para leer, escribir y borrar metadatos (EXIF, GPS, IPTC, XMP...) de imágenes, vídeos y otros formatos.
 
 ```bash
 # Instalar exiftool
