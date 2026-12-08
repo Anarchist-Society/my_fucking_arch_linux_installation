@@ -556,29 +556,9 @@ sudo pacman --sync yt-dlp ffmpeg python-curl_cffi
 # Instalar exiftool
 sudo pacman --sync exiftool
 ```
-
-> `exiftool` es un nombre virtual en los repositorios oficiales: lo proporciona `perl-image-exiftool` (repo `extra`). Por eso `sudo pacman -S exiftool` instala `perl-image-exiftool`; se puede comprobar con `pacman -Qe exiftool`.
-
 | Paquete | Propósito |
 |---------|-----------|
 | `perl-image-exiftool` (provee `exiftool`) | Leer, editar y borrar metadatos de imágenes y otros archivos |
-
-```bash
-# Comprobar la versión instalada
-exiftool -ver
-
-# Ver los metadatos de una imagen
-exiftool foto.jpg
-
-# Ver todos los grupos de etiquetas con su nombre completo
-exiftool -G1 -a -s foto.jpg
-
-# Borrar todos los metadatos (crea una copia `foto.jpg_original`)
-exiftool -all= foto.jpg
-
-# Borrar sin conservar la copia original
-exiftool -overwrite_original -all= foto.jpg
-```
 
 ## Hardware
 
