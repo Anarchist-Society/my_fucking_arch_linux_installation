@@ -123,6 +123,7 @@ account    include      system-local-login
 session    include      system-local-login
 session    optional     pam_gnome_keyring.so auto_start
 password   include      system-local-login
+password   include      system-auth
 ```
 
 Si cambias la contraseña del usuario, añade también en `/etc/pam.d/passwd` ([GNOME Keyring#Automatically change keyring password with user password](https://wiki.archlinux.org/title/GNOME/Keyring#Automatically_change_keyring_password_with_user_password)):
@@ -135,11 +136,14 @@ Yo lo tengo así:
 
 ```text
 #%PAM-1.0
-
-auth       include     system-auth
-account    include     system-auth
-password   include     system-auth
-password   optional    pam_gnome_keyring.so
+auth       requisite    pam_nologin.so
+auth       include      system-local-login
+auth       optional     pam_gnome_keyring.so
+account    include      system-local-login
+session    include      system-local-login
+session    optional     pam_gnome_keyring.so auto_start
+password   include      system-local-login
+password   include      system-auth
 ```
 
 ## Terminal
