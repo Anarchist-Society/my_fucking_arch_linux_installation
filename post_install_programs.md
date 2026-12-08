@@ -509,7 +509,7 @@ sudo pacman --sync unzip
 
 ### 7zip
 
-[7-Zip](https://www.7-zip.org) es un archivador de archivos con alta ratio de compresión. Se distribuye bajo la LGPL y soporta formatos como 7z, ZIP, RAR, TAR o GZ.
+[7-Zip](https://wiki.archlinux.org/title/7-Zip) es un archivador de archivos con alta ratio de compresión. Se distribuye bajo la LGPL y soporta formatos como 7z, ZIP, RAR, TAR o GZ.
 
 ```bash
 # Instalar 7zip
