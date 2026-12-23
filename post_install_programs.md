@@ -35,6 +35,7 @@ Estos son los programas que uso en el sistema, ordenados por categoría.
   - [mpv](#mpv)
   - [yt-dlp](#yt-dlp)
   - [exiftool](#exiftool)
+  - [qbittorrent](#qbittorrent)
 - [Hardware](#hardware)
   - [slimbook-bios-ec](#slimbook-bios-ec)
   - [zsa-moonlander](#zsa-moonlander)
@@ -559,6 +560,19 @@ sudo pacman --sync exiftool
 | Paquete | Propósito |
 |---------|-----------|
 | `perl-image-exiftool` (provee `exiftool`) | Leer, editar y borrar metadatos de imágenes y otros archivos |
+
+### qbittorrent
+
+[qBittorrent](https://wiki.archlinux.org/title/QBittorrent) es un cliente BitTorrent con interfaz gráfica, basado en Qt. Permite abrir archivos `.torrent` y enlaces magnet.
+
+```bash
+# Instalar qBittorrent
+sudo pacman --sync qbittorrent
+```
+
+| Paquete | Propósito |
+|---------|-----------|
+| `qbittorrent` | Cliente BitTorrent con interfaz gráfica |
 
 ## Hardware
 
