@@ -8,6 +8,7 @@
 - [Exam Environment (freeCodeCamp)](#exam-environment-freecodecamp)
 - [Minecraft (Java Edition)](#minecraft-java-edition)
 - [BedrockOnLinux](#bedrockonlinux)
+- [Epic Games Launcher](#epic-games-launcher)
 - [Servidor de Minecraft (Java Edition)](#servidor-de-minecraft-java-edition)
 - [PCSX2](#pcsx2)
 - [RPCS3](#rpcs3)
@@ -103,6 +104,19 @@ paru --sync bedrock-on-linux-bin
 | Paquete | Propósito |
 |---------|-----------|
 | `bedrock-on-linux-bin` | Launcher de Minecraft Bedrock (AppImage) |
+
+## Epic Games Launcher
+
+[Epic Games Launcher](https://launcher.epicgames.com/) es el cliente oficial de la Epic Games Store, disponible en Linux en versión Preview a partir del paquete `.deb` de Epic.
+
+```bash
+# Instalar Epic Games Launcher
+paru --sync epic-games-launcher-bin
+```
+
+| Paquete | Propósito |
+|---------|-----------|
+| `epic-games-launcher-bin` | Cliente oficial de Epic Games Store (`.deb` de Epic reempaquetado) |
 
 ## Servidor de Minecraft (Java Edition)
 
