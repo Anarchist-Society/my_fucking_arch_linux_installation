@@ -10,6 +10,7 @@
 - [Servidor de Minecraft (Java Edition)](#servidor-de-minecraft-java-edition)
 - [PCSX2](#pcsx2)
 - [RPCS3](#rpcs3)
+- [BedrockOnLinux](#bedrockonlinux)
 
 ---
 
@@ -402,3 +403,28 @@ paru --sync rpcs3-git
 | Paquete | Propósito |
 |---------|-----------|
 | `rpcs3-git` | Emulador de PS3 desde la rama de desarrollo, con frontend Qt y renderizado Vulkan/OpenGL |
+
+## BedrockOnLinux
+
+[BedrockOnLinux](https://github.com/Wyze3306/BedrockOnLinux) ejecuta **Minecraft Bedrock (la versión de Windows)** en Linux mediante WineGDK/Proton y Vulkan, con inicio de sesión de Microsoft, amigos, servidores y Realms. Requiere una cuenta de Microsoft que posea el juego y conexión a internet para arrancar, porque Microsoft entrega la clave en cada inicio. El paquete AUR `bedrock-on-linux-bin` distribuye el AppImage de la última versión junto con sus dependencias.
+
+```bash
+# Instalar BedrockOnLinux desde AUR
+paru --sync bedrock-on-linux-bin
+```
+
+| Paquete | Propósito |
+|---------|-----------|
+| `bedrock-on-linux-bin` | AppImage de BedrockOnLinux, `/usr/bin/bedrock-on-linux`, entrada `.desktop` e iconos |
+
+El launcher guarda todos sus datos —juego, motor, sesión y mundos— en `~/.local/share/bedrock-on-linux`. Los mundos de Bedrock están en:
+
+```text
+~/.local/share/bedrock-on-linux/compatdata/pfx/drive_c/users/steamuser/AppData/Roaming/Minecraft Bedrock/Users/<tu-id>/games/com.mojang/minecraftWorlds
+```
+
+**Uso:** abre **BedrockOnLinux** desde Hyprland (o ejecuta `bedrock-on-linux`), inicia sesión con tu cuenta de Microsoft y pulsa **PLAY**. La primera vez descarga el juego desde Microsoft.
+
+**Actualización:** usa `paru --sync --refresh --sysupgrade`. Como el AppImage lo gestiona el paquete AUR, rechaza la actualización interna del launcher si te la propone (`network_updates` está en `ask` en `~/.local/share/bedrock-on-linux/settings.json`).
+
+**Diagnóstico:** `bedrock-on-linux doctor` revisa el sistema y `bedrock-on-linux repair` reconstruye el entorno Windows sin tocar los mundos. Los logs están en `~/.local/share/bedrock-on-linux/logs/`.
