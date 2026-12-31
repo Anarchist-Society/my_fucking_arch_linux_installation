@@ -811,7 +811,7 @@ sudo pacman --sync ppsspp
 
 ### mangohud
 
-[MangoHud](https://github.com/flightlessmango/MangoHud) es una capa de superposición para Vulkan y OpenGL que muestra FPS, tiempos de fotograma, uso y temperatura de CPU y GPU, RAM y VRAM dentro de los juegos. Se activa con `mangohud %command%` en las opciones de lanzamiento de Steam o con `MANGOHUD=1`; se muestra u oculta con `Shift + F12`.
+[MangoHud](https://github.com/flightlessmango/MangoHud) es una capa de superposición para Vulkan y OpenGL que muestra FPS, tiempos de fotograma, uso y temperatura de CPU y GPU, RAM y VRAM dentro de los juegos.
 
 ```bash
 # Instalar MangoHud
